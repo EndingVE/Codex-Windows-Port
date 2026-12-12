@@ -255,3 +255,7 @@ maintained by** the original author or the upstream CodexBar project.
 
 - Original: <https://github.com/steipete/CodexBar>
 - This port: <https://github.com/EndingVE/Codex-Windows-Port>
+
+## Author
+
+Maintained by [Stefano Aracena](https://aracena.dev) — [Engineering & AI Services](https://aracena.dev/en/services/).
